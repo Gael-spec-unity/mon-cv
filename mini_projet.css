@@ -7,6 +7,7 @@
     --bleu-clair : #C7DCF7;
     --gris-texte : #333333;
     --bordure-techno : #7aa9e0;
+    --ombre : #333333;
 }
 
 body.dark{
@@ -18,10 +19,14 @@ body.dark{
     --bleu-clair: #2e2e2e;
     --gris-texte: #e0e0e0;
     --bordure-techno: #5a8fd0;
+    --ombre : #000000;
 }
 
 *{
     margin: 0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
 }
 .light{
     background: #fff;
@@ -124,6 +129,11 @@ header .info img{
     color: var(--color);
 }
 
+/* liens cliquables (email, GitHub) */
+.sous_info a{
+    color: var(--bleu-moyen);
+}
+
 main{
     display: flex;
     flex-direction: row;
@@ -142,7 +152,7 @@ main section div{
     flex-direction: column;
     justify-content: center;
     align-items: start;
-    box-shadow: 8px 8px 8px var(--gris-texte);
+    box-shadow: 8px 8px 8px var(--ombre);
 }
 
 main section .box2 img{
@@ -201,14 +211,14 @@ main section .box2 .date{
 main .droite{
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
 }
 footer{
     height: 50px;
     text-align: center;
     color: var(--bleu-moyen);
-    box-shadow: 0px -8px 8px var(--gris-texte);
+    box-shadow: 0px -8px 8px var(--ombre);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -221,6 +231,16 @@ footer{
 }
 h3{
     margin-bottom: 10px;
+}
+
+/* ===== ECRANS MOYENS (portable / tablette) ===== */
+@media (max-width: 1300px) {
+  main {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
 }
 
 /* ===== RESPONSIVE - TELEPHONE ===== */
