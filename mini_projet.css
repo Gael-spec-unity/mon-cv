@@ -222,3 +222,73 @@ footer{
 h3{
     margin-bottom: 10px;
 }
+
+/* ===== RESPONSIVE - TELEPHONE ===== */
+@media (max-width: 768px) {
+
+  .info {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+    margin: 15px;
+    padding: 15px;
+  }
+
+  header .info img {
+    width: 140px;
+    height: 140px;
+  }
+
+  .info h1 {
+    font-size: 22px;
+  }
+
+  .sous_info {
+    margin: 15px;
+  }
+
+  main {
+    flex-direction: column;
+    margin-left: 0;
+    margin-right: 0;
+    margin-bottom: 50px;
+    gap: 0;
+  }
+
+  main section div {
+    width: auto;
+    margin: 15px;
+    padding: 20px;
+  }
+
+  main section .box2 img {
+    width: 100%;
+    height: auto;
+  }
+
+  main section .box2 b {
+    flex-wrap: wrap;
+  }
+
+  main section .box2 b p {
+    margin: 5px;
+  }
+
+  .theme {
+    justify-content: center;
+  }
+}
+
+/* ===== TRES PETIT TELEPHONE ===== */
+@media (max-width: 400px) {
+  header .info img {
+    width: 110px;
+    height: 110px;
+  }
+  .info h1 {
+    font-size: 19px;
+  }
+  main section div {
+    padding: 15px;
+  }
+}
