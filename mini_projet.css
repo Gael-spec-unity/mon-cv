@@ -302,7 +302,9 @@ h3{
   }
 
   main section .qlt{
-    width: 100%;
+   width: 100%;
+   margin: 5px;
+   border-raduis:5px;
   }
 
   .theme {
