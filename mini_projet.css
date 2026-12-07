@@ -1,24 +1,24 @@
 :root{
-    --color : #0A2A6B;
-    --bleu-fond: #5A8FD0;
+    --color : #1B2A41;
+    --bleu-fond: #F4F1EA;
     --blanc : #ffffff;
-    --bleu-moyen : #2B5BA6;
-    --bleu-tres-claire: #EAF2FF;
-    --bleu-clair : #C7DCF7;
-    --gris-texte : #333333;
-    --bordure-techno : #7aa9e0;
-    --ombre : rgba(0, 0, 0, 0.25);
+    --bleu-moyen : #3E4C63;
+    --bleu-tres-claire: #F5F2EB;
+    --bleu-clair : #E6E0D2;
+    --gris-texte : #2B2B2B;
+    --bordure-techno: #B08D57;
+    --ombre : rgba(0, 0, 0, 0.18);
 }
 
 body.dark{
-    --bleu-fond: #0b1426;
-    --blanc: #16243f;
-    --color: #ffffff;
-    --bleu-moyen: #7aa9e0;
-    --bleu-tres-claire: #16243f;
-    --bleu-clair: #1f3358;
-    --gris-texte: #e0e0e0;
-    --bordure-techno: #5a8fd0;
+    --bleu-fond: #12161F;
+    --blanc: #1C2230;
+    --color: #F2EEE6;
+    --bleu-moyen: #C9A96E;
+    --bleu-tres-claire: #1C2230;
+    --bleu-clair: #2A3244;
+    --gris-texte: #DAD6CC;
+    --bordure-techno: #B08D57;
     --ombre : rgba(0, 0, 0, 0.5);
 }
 
