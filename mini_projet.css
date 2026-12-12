@@ -1,17 +1,12 @@
 :root{
-   --grey : rgb(153, 146, 146);
-   --noir : #1a1818;
-   --bleu : rgb(10, 10, 231);
-   --bleu-ombre : rgb(15, 128, 233);
-   --couleur-h3: #fff;
+   --noir : #221f1f; 
+   --blanc: #ffffff;
+   --bleu: rgb(4, 176, 255);
 }
 
 body.dark{
-    --grey : rgb(31, 26, 26);
-    --noir : #706c6c;
-    --bleu : rgb(10,10,231);
-    --bleu-ombre : rgb(15, 128, 233);
-    --couleur-h3: #000;
+   --noir:#ffff;
+   --blanc:rgb(43, 40, 40);
 }
 
 *{
@@ -21,15 +16,16 @@ body{
     font-family: Arial, Helvetica, sans-serif;
 }
 .light{
-    background: linear-gradient(45deg, #fff, var(--grey));
-    color: #000;
+    background: var(--blanc);
+    color: var(--noir);
 }
 .dark{
-    background: #000;
-    color: #fff;
+    background: var(--blanc);
+    color: var(--noir);
 }
 
 .theme{
+    background: var(--blanc);
     display: flex;
     height: 50px;
     justify-content: space-between;
@@ -47,10 +43,6 @@ body{
     padding: 10px;
     
 }
- .dark .theme{
-    background: var(--grey);
- }
-
 .btn-light{
     background: linear-gradient(90deg, #fff, #000);
     padding: 5px;
@@ -58,7 +50,7 @@ body{
     width: 150px;
     height: 30px;
     font-weight: bold;
-    border: 2px solid var(--bordure-techno);
+    border: 1px solid var(--noir);
     color: var(--bleu-moyen);
     box-shadow: 0px 6px 6px grey;
     transition: 0.65s;
@@ -66,7 +58,7 @@ body{
 .btn-light:hover{
     transform: scale(0.9);
     background: linear-gradient(90deg, #000, #fff);
-    color: var(--bleu-ombre);
+    color: var(--bleu);
     box-shadow: 0px 4px 20px var(--bleu-ombre);
 }
 
@@ -77,8 +69,8 @@ body{
     width: 150px;
     height: 30px;
     font-weight: bold;
-    border: 2px solid var(--bordure-techno);
-    color: var(--bleu-moyen);
+    border: 1px solid var(--blanc);
+    color: var(--blanc);
     box-shadow: 0px 6px 6px grey;
     transition: 0.65s;
 }
@@ -87,14 +79,14 @@ body{
     transform: scale(0.9);
     background: linear-gradient(90deg, #fff, #000);
     color: var(--bleu);
-    box-shadow: 0px 4px 20px var(--bleu-ombre);
+    box-shadow: 0px 4px 20px var(--bleu);
 }
 
 header .info img{
+    border: 2px solid var(--bleu);
     border-radius: 50%;
     height: 200px;
     width: 200px;
-    box-shadow: 0px 4px 40px var(--bleu-ombre);
     transition: 0.3s;
 }
 
@@ -102,7 +94,6 @@ header .info img{
     margin: 30px;
     padding: 20px;
     border-radius: 5px;
-    box-shadow: 0px 6px 8px rgb(110, 106, 106);
     gap: 50px;
     display: flex;
     flex-direction: row;
@@ -117,23 +108,25 @@ header .info img{
     color: var(--bleu-ombre);
 }
 
+.bio{
+  margin-bottom: 50px;  
+}
 .sous_info{
-     margin: 20px;
-     padding: 10px;
-    border-radius: 5px;
-    box-shadow: 0px 6px 40px rgb(110, 106, 106);
-    gap:5px;
-    display:flex;
+    display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: start;
-}
-.sous_info h2{
-    color: var(--bleu);
+    align-items: center;
 }
 
-.sous_info p strong {
-    color: var(--bleu-ombre);
+.sous_info .sous_info2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+}
+.sous_info p b {
+    color: var(--noir);
 }
 
 /* liens cliquables (email, GitHub) */
@@ -166,28 +159,28 @@ main section .box2 img{
     margin: 5px;
     border-radius: 5px;
 }
-h3, strong{
-    color: var(--couleur-h3);
-    text-shadow: 0px 4px 30px var(--noir);
+h2, strong{
+    color: var(--noir);
 }
 
 main section .box2, main section .box1, main section .box3{
-    background: linear-gradient(75deg, #ffff, grey, var(--grey), rgb(53, 50, 50) );
+    box-shadow: 0px 6px 40px var(--noir);
     transition: 0.45s;
 }
 main section .box1:hover, main section .box2:hover, main section .box3:hover{
-    transform: scale(0.95);
+    transform: scale(1.05);
 }
 main section .qlt{
-    background: var(--noir);
+    background: var(--blanc);
+    border: 2px solid var(--bleu);
     transition: 0.45s;
 }
 
 main section .qlt p{
-    color: var(--grey);
+    color: var(--noir);
 }
 main section .qlt:hover{
-    transform: scale(0.95);
+    transform: scale(1.09);
 }
 
 main section .box2 b{
@@ -201,14 +194,10 @@ main section .box2 b p{
     padding: 5px;
     margin: 10px;
     background: var(--bleu-ombre);
-    border: 1px solid var(--bleu-ombre);
+    border: 1px solid var(--bleu);
     border-radius: 10px;
-    color: #000;
+    color: var(--bleu);
     transition: 0.3s;
-}
-
-main section .box2 b p:hover{
-    background: var(--bleu);
 }
 
 main section .box2 .date{
@@ -224,7 +213,7 @@ main .droite{
 footer{
     height: 50px;
     text-align: center;
-    color: var(--bleu-ombre);
+    color: var(--bleu);
     box-shadow: 0px -8px 8px grey;
     display: flex;
     align-items: center;
@@ -236,7 +225,7 @@ footer{
     font-size: 15px;
     margin-bottom: 10px;
 }
-h3{
+h2{
     margin-bottom: 10px;
 }
 
@@ -302,9 +291,7 @@ h3{
   }
 
   main section .qlt{
-   width:auto;
-   margin: 5px;
-   border-raduis:5px;
+    width: 100%;
   }
 
   .theme {
