@@ -255,6 +255,8 @@ h2{
     height: 110px;
   }
 
+
+
   .info h1 {
     font-size: 22px;
   }
@@ -291,7 +293,7 @@ h2{
   }
 
   main section .qlt{
-    width: 100%;
+    width: auto;
   }
 
   .theme {
