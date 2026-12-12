@@ -305,6 +305,13 @@ h2{
   }
 }
 
+header .sous_info .sous_info2{
+   flex-direction: column;
+    justify-content: center ;
+    align-items : center;
+}
+    
+
 /* ===== TRES PETIT TELEPHONE ===== */
 @media (max-width: 400px) {
   header .info img {
